@@ -275,6 +275,8 @@ body, .m-card, .service-item, .portfolio-item, .calculator-card, .contact-card, 
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 90px;
+    overflow-x: hidden;
+    width: 100%;
 }
 
 body {
@@ -284,6 +286,7 @@ body {
     font-size: 16px;
     line-height: 1.6;
     overflow-x: hidden;
+    width: 100%;
     position: relative;
 }
 
@@ -639,6 +642,7 @@ strong {
     font-size: 13px;
     line-height: 1.5;
     background-color: rgba(10, 11, 14, 0.5);
+    overflow-x: auto;
 }
 
 .c-line {
@@ -1798,6 +1802,10 @@ strong {
 }
 
 @media (max-width: 768px) {
+    .glow-blob {
+        display: none !important;
+    }
+
     .section-header h2 {
         font-size: 32px;
     }
@@ -1897,6 +1905,27 @@ strong {
         flex-direction: column;
         gap: 16px;
         text-align: center;
+    }
+
+    .methodology-profile {
+        padding: 24px;
+    }
+    
+    .m-card {
+        grid-template-columns: 1fr;
+        row-gap: 16px;
+        padding: 24px;
+    }
+    
+    .m-card-icon {
+        grid-row: auto;
+    }
+    
+    .m-card-badge {
+        position: static;
+        margin-top: 8px;
+        align-self: flex-start;
+        width: fit-content;
     }
 }
 
